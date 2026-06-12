@@ -1,0 +1,141 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #2A292F;
+    font-family: 'Times New Roman', Times, serif;
+    color: #fff; /* texto branco para fundo escuro */
+}
+
+/* CABEÇALHO */
+.Navbar {
+    background-color: #1b5e09;
+    display: flex;
+    padding: 16px;
+    color: #000;
+}
+
+.Navbar__Link {
+    padding-right: 16px;
+}
+
+.Navbar__Items {
+    display: flex;
+    gap: 16px;
+}
+
+.Navbar__Items--right {
+    margin-left: auto;
+}
+
+.Navbar__Link img {
+    height: 40px;
+    vertical-align: middle;
+}
+
+.Navbar__Link a {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    font-size: 20px;
+}
+
+/* PARALLAX */
+.imagem_parallax {
+    background-image: url('image copy.png');
+    min-height: 500px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.9;
+}
+
+/* TITULO */
+#titulo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 4em;
+    background-color: #ebc729;
+}
+
+/* LAYOUT PADRÃO */
+.layout-padrao {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+    padding: 2rem;
+}
+
+/* TITULO BROWN */
+.title-brown {
+    font-size: 2.2rem;
+    color: rgb(255, 0, 255);
+    padding: 10px 20px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+/* IMAGENS */
+.imgt {
+    display: block;
+    margin: auto;
+    width: 30%;
+    border-radius: 16px;
+    background-color: floralwhite;
+}
+
+/* TEXTO PRINCIPAL */
+.main-text {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 5% 0;
+    font-size: larger;
+}
+
+/* CARTÕES */
+#cartoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    justify-items: center;
+}
+
+.card {
+    background-color: #4CAF50;
+    padding: 1rem;
+    border-radius: 20px;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    width: 250px;
+    height: 250px;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+.container h4 {
+    font-size: 1.2rem;
+}
+
+.container p {
+    font-size: 1rem;
+}
+
+/* VIDEO */
+#video video {
+    width: 700px;
+    height: 370px;
+    border-radius: 20px;
+    display: block;
+    margin: 2rem auto;
+}
